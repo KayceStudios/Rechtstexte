@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Einladung &mdash; Party!</title>
+<style>
+  /* Derselbe Verlauf wie der Login-Bildschirm der App (AUTH_GRADIENT). */
+  * { box-sizing: border-box; }
+  html, body { min-height: 100%; }
+  body {
+    margin: 0;
+    background: linear-gradient(180deg,#6E2CA8,#9B1E8C,#C51A6B,#DE2F45,#EC5A1C,#F98D08);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    padding: 34px 20px;
+  }
+
+  .sky { position: fixed; inset: 0; pointer-events: none; }
+  .sky i, .sky b {
+    position: absolute; display: block;
+    opacity: var(--o);
+    animation: blink 3s ease-in-out infinite alternate;
+  }
+  .sky i { background: #fff; border-radius: 50%; box-shadow: 0 0 6px rgba(255,255,255,0.8); }
+  .sky b {
+    background: #fff;
+    clip-path: polygon(50% 0%, 56% 44%, 100% 50%, 56% 56%, 50% 100%, 44% 56%, 0% 50%, 44% 44%);
+  }
+  @keyframes blink { from { opacity: calc(var(--o) * 0.2); } to { opacity: var(--o); } }
+  @media (prefers-reduced-motion: reduce) { .sky i, .sky b { animation: none; } }
+
+  .box { position: relative; text-align: center; max-width: 420px; width: 100%; }
+  .logo { width: 224px; max-width: 62%; height: auto; margin: 0 auto 26px; display: block; }
+
+  .mark {
+    width: 78px; height: 78px; margin: 0 auto 20px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.14);
+    border: 2px solid rgba(255,255,255,0.55);
+    backdrop-filter: blur(6px);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 36px; line-height: 1;
+    animation: pop 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+  }
+  @keyframes pop { from { transform: scale(0.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .mark { animation: none; } }
+
+  h1 { font-size: 26px; font-weight: 800; margin: 0 0 10px; letter-spacing: -0.4px;
+       text-shadow: 0 2px 14px rgba(0,0,0,0.25); text-wrap: balance; }
+  p  { margin: 0; font-size: 16px; color: rgba(255,255,255,0.92); text-shadow: 0 1px 8px rgba(0,0,0,0.2); }
+
+  /* Der Freundescode, gross zum Abtippen, falls der Knopf nicht geht. */
+  .code {
+    margin: 22px auto 0;
+    background: rgba(255,255,255,0.13);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 16px;
+    padding: 14px 18px;
+    font-size: 30px; font-weight: 800; letter-spacing: 6px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .btn {
+    display: block; margin-top: 14px;
+    border-radius: 30px; padding: 16px 20px;
+    font-size: 16px; font-weight: 800; text-decoration: none;
+    border: 2px solid transparent;
+  }
+  .primary { background: #fff; color: #C51A6B; box-shadow: 0 8px 26px rgba(0,0,0,0.22); }
+  .ghost   { background: rgba(255,255,255,0.12); color: #fff; border-color: rgba(255,255,255,0.45); }
+
+  .note { margin-top: 20px; font-size: 13.5px; color: rgba(255,255,255,0.76); }
+  .foot { margin-top: 30px; font-size: 12.5px; color: rgba(255,255,255,0.6); }
+  .foot a { color: rgba(255,255,255,0.78); }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="sky"><i style="top:6.38%;left:23%;width:4px;height:4px;--o:0.289;animation-duration:2s;animation-delay:0.00s"></i><i style="top:27.84%;left:76%;width:1.5px;height:1.5px;--o:0.260;animation-duration:3s;animation-delay:0.12s"></i><i style="top:49.30%;left:32%;width:1.5px;height:1.5px;--o:0.146;animation-duration:4s;animation-delay:0.24s"></i><i style="top:12.76%;left:85%;width:2.5px;height:2.5px;--o:0.573;animation-duration:5s;animation-delay:0.36s"></i><i style="top:34.22%;left:41%;width:1.5px;height:1.5px;--o:0.404;animation-duration:2s;animation-delay:0.48s"></i><i style="top:55.68%;left:94%;width:1.5px;height:1.5px;--o:0.050;animation-duration:3s;animation-delay:0.60s"></i><i style="top:19.14%;left:50%;width:2.5px;height:2.5px;--o:0.319;animation-duration:4s;animation-delay:0.72s"></i><i style="top:40.60%;left:6%;width:1.5px;height:1.5px;--o:0.223;animation-duration:5s;animation-delay:0.84s"></i><i style="top:4.06%;left:59%;width:4px;height:4px;--o:0.666;animation-duration:2s;animation-delay:0.96s"></i><i style="top:25.52%;left:15%;width:2.5px;height:2.5px;--o:0.515;animation-duration:3s;animation-delay:1.08s"></i><i style="top:46.98%;left:68%;width:1.5px;height:1.5px;--o:0.092;animation-duration:4s;animation-delay:1.20s"></i><i style="top:10.44%;left:24%;width:1.5px;height:1.5px;--o:0.379;animation-duration:5s;animation-delay:1.32s"></i><i style="top:31.90%;left:77%;width:2.5px;height:2.5px;--o:0.299;animation-duration:2s;animation-delay:1.44s"></i><i style="top:53.36%;left:33%;width:1.5px;height:1.5px;--o:0.135;animation-duration:3s;animation-delay:1.56s"></i><i style="top:16.82%;left:86%;width:1.5px;height:1.5px;--o:0.626;animation-duration:4s;animation-delay:1.68s"></i><i style="top:38.28%;left:42%;width:2.5px;height:2.5px;--o:0.134;animation-duration:5s;animation-delay:1.80s"></i><i style="top:1.74%;left:95%;width:4px;height:4px;--o:0.438;animation-duration:2s;animation-delay:1.92s"></i><i style="top:23.20%;left:51%;width:1.5px;height:1.5px;--o:0.376;animation-duration:3s;animation-delay:2.04s"></i><i style="top:44.66%;left:7%;width:2.5px;height:2.5px;--o:0.229;animation-duration:4s;animation-delay:2.16s"></i><i style="top:8.12%;left:60%;width:1.5px;height:1.5px;--o:0.737;animation-duration:5s;animation-delay:2.28s"></i><i style="top:29.58%;left:16%;width:1.5px;height:1.5px;--o:0.176;animation-duration:2s;animation-delay:2.40s"></i><i style="top:51.04%;left:69%;width:2.5px;height:2.5px;--o:0.102;animation-duration:3s;animation-delay:2.52s"></i><i style="top:14.50%;left:25%;width:1.5px;height:1.5px;--o:0.452;animation-duration:4s;animation-delay:2.64s"></i><i style="top:35.96%;left:78%;width:1.5px;height:1.5px;--o:0.323;animation-duration:5s;animation-delay:2.76s"></i><i style="top:57.42%;left:34%;width:4px;height:4px;--o:0.108;animation-duration:2s;animation-delay:2.88s"></i><i style="top:20.88%;left:87%;width:1.5px;height:1.5px;--o:0.219;animation-duration:3s;animation-delay:3.00s"></i><i style="top:42.34%;left:43%;width:1.5px;height:1.5px;--o:0.161;animation-duration:4s;animation-delay:3.12s"></i><i style="top:5.80%;left:96%;width:2.5px;height:2.5px;--o:0.529;animation-duration:5s;animation-delay:3.24s"></i><i style="top:27.26%;left:52%;width:1.5px;height:1.5px;--o:0.416;animation-duration:2s;animation-delay:3.36s"></i><i style="top:48.72%;left:8%;width:1.5px;height:1.5px;--o:0.219;animation-duration:3s;animation-delay:3.48s"></i><i style="top:12.18%;left:61%;width:2.5px;height:2.5px;--o:0.261;animation-duration:4s;animation-delay:3.60s"></i><i style="top:33.64%;left:17%;width:1.5px;height:1.5px;--o:0.220;animation-duration:5s;animation-delay:3.72s"></i><i style="top:55.10%;left:70%;width:4px;height:4px;--o:0.095;animation-duration:2s;animation-delay:3.84s"></i><i style="top:18.56%;left:26%;width:2.5px;height:2.5px;--o:0.510;animation-duration:3s;animation-delay:3.96s"></i><i style="top:40.02%;left:79%;width:1.5px;height:1.5px;--o:0.330;animation-duration:4s;animation-delay:4.08s"></i><i style="top:3.48%;left:35%;width:1.5px;height:1.5px;--o:0.303;animation-duration:5s;animation-delay:4.20s"></i><i style="top:24.94%;left:88%;width:2.5px;height:2.5px;--o:0.280;animation-duration:2s;animation-delay:4.32s"></i><i style="top:46.40%;left:44%;width:1.5px;height:1.5px;--o:0.172;animation-duration:3s;animation-delay:4.44s"></i><i style="top:9.86%;left:0%;width:1.5px;height:1.5px;--o:0.604;animation-duration:4s;animation-delay:4.56s"></i><i style="top:31.32%;left:53%;width:2.5px;height:2.5px;--o:0.441;animation-duration:5s;animation-delay:4.68s"></i><b style="top:9%;left:70%;width:12px;height:12px;--o:0.663;animation-delay:1.40s"></b><b style="top:15%;left:7%;width:22px;height:22px;--o:0.605;animation-delay:0.14s"></b><b style="top:21%;left:84%;width:16px;height:16px;--o:0.546;animation-delay:1.68s"></b><b style="top:30%;left:12%;width:20px;height:20px;--o:0.459;animation-delay:0.24s"></b><b style="top:36%;left:91%;width:18px;height:18px;--o:0.401;animation-delay:1.82s"></b><b style="top:44%;left:18%;width:13px;height:13px;--o:0.323;animation-delay:0.36s"></b></div>
+<div class="box">
+  <img class="logo" src="party-logo.png" alt="Party!">
+  <div class="mark" id="mark">&#127881;</div>
+  <h1 id="title">Party!</h1>
+  <p id="text">Partys planen, Freunde einladen, nichts verpassen.</p>
+
+  <div class="code" id="codeBox" hidden></div>
+
+  <a class="btn primary" id="openBtn" href="#" hidden>In Party! &ouml;ffnen</a>
+  <a class="btn ghost" id="storeBtn" href="#" hidden>Im App Store laden</a>
+
+  <p class="note" id="note"></p>
+  <p class="foot">
+    <a href="impressum.html">Impressum</a> &middot;
+    <a href="datenschutz.html">Datenschutz</a> &middot;
+    <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
+  </p>
+</div>
+
+<script>
+// ────────────────────────────────────────────────────────────
+// Landeseite fuer geteilte Links (src/lib/links.ts in der App).
+//
+//   ?p=<Party-Kennung>   Einladung zu einer Party
+//   ?f=<Freundescode>    Jemand moechte befreundet sein
+//   ohne Parameter       nur die App
+//
+// ⚠️ Bewusst KEINE automatische Weiterleitung in die App. Ein Versuch
+// auf `partyapp:///…` zeigt in Safari eine Fehlermeldung, wenn die App
+// fehlt — und genau derjenige ist der wichtigste Besucher hier. Er
+// bekommt zwei klare Knoepfe statt eines Fehlers.
+//
+// ⚠️ Universal Links wuerden die Zwischenseite ersparen, brauchen aber
+// `associatedDomains` in app.json und eine Datei auf der Domain, also
+// einen neuen Build. Die Adressen hier bleiben dann dieselben.
+// ────────────────────────────────────────────────────────────
+
+// Sobald die App im Store ist, hier eintragen. Solange leer, sagt die
+// Seite ehrlich, dass die App noch nicht zu holen ist.
+var APP_STORE_URL = '';
+
+var TEXT = {
+  de: {
+    party:      ['\uD83C\uDF89', 'Du bist eingeladen!', 'Jemand hat dich zu einer Party eingeladen. \u00D6ffne sie in Party!, um zu- oder abzusagen.'],
+    friend:     ['\uD83D\uDC4B', 'Werdet Freunde', 'Jemand m\u00F6chte mit dir bei Party! befreundet sein. Dieser Code f\u00FChrt zum Profil:'],
+    app:        ['\uD83C\uDF89', 'Party!', 'Partys planen, Freunde einladen, nichts verpassen.'],
+    open:       'In Party! \u00F6ffnen',
+    store:      'Im App Store laden',
+    haveApp:    'Du hast die App noch nicht? Dann l\u00E4dst du sie unten.',
+    soon:       'Die App ist noch nicht im App Store \u2014 sie kommt in den n\u00E4chsten Wochen. Wer sie schon hat, kommt mit dem Knopf oben hinein.',
+  },
+  en: {
+    party:      ['\uD83C\uDF89', "You're invited!", 'Someone invited you to a party. Open it in Party! to accept or decline.'],
+    friend:     ['\uD83D\uDC4B', 'Become friends', 'Someone wants to be friends with you on Party! This code leads to their profile:'],
+    app:        ['\uD83C\uDF89', 'Party!', 'Plan parties, invite friends, never miss one.'],
+    open:       'Open in Party!',
+    store:      'Get it on the App Store',
+    haveApp:    "Don't have the app yet? Get it below.",
+    soon:       "The app isn't on the App Store yet \u2014 it arrives in the next few weeks. If you already have it, use the button above.",
+  }
+};
+
+(function () {
+  var lang = (navigator.language || 'en').toLowerCase().indexOf('de') === 0 ? 'de' : 'en';
+  var T = TEXT[lang];
+  document.documentElement.lang = lang;
+
+  var q = new URLSearchParams(location.search);
+
+  // ⚠️ Nur erwartete Zeichen durchlassen. Ohne das koennte ein
+  // praeparierter Link einen beliebigen Pfad in die App schicken.
+  var party = (q.get('p') || '').replace(/[^0-9a-fA-F-]/g, '').slice(0, 36);
+  var code  = (q.get('f') || '').toUpperCase().replace(/[^0-9A-Z]/g, '').slice(0, 6);
+
+  var kind = party ? 'party' : (code ? 'friend' : 'app');
+  var deep = party ? 'partyapp:///party/' + party
+           : code  ? 'partyapp:///friends?code=' + code
+                   : 'partyapp:///';
+
+  document.getElementById('mark').textContent = T[kind][0];
+  document.getElementById('title').textContent = T[kind][1];
+  document.getElementById('text').textContent = T[kind][2];
+
+  if (code) {
+    var box = document.getElementById('codeBox');
+    box.textContent = code;
+    box.hidden = false;
+  }
+
+  var open = document.getElementById('openBtn');
+  open.textContent = T.open;
+  open.href = deep;
+  open.hidden = false;
+
+  var store = document.getElementById('storeBtn');
+  var note = document.getElementById('note');
+  if (APP_STORE_URL) {
+    store.textContent = T.store;
+    store.href = APP_STORE_URL;
+    store.hidden = false;
+    note.textContent = T.haveApp;
+  } else {
+    note.textContent = T.soon;
+  }
+})();
+</script>
+</body>
+</html>
